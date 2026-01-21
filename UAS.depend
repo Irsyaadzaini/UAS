@@ -1,0 +1,14 @@
+# depslib dependency file v1.0
+1768029459 source:c:\users\email\desktop\new folder\uas\main.cpp
+	<windows.h>
+	<vector>
+	<string>
+	<map>
+	<set>
+	<fstream>
+	<sstream>
+	<algorithm>
+	<codecvt>
+	<locale>
+	<iostream>
+
